@@ -1,0 +1,16 @@
+# ZELDA: The Minish Cap Script Editor - Python Edition
+# Requirements file for dependencies
+
+# Core Python requirement
+# Python >= 3.8
+
+# GUI Framework (usually included with Python)
+# tkinter - Built into Python standard library
+
+# Translation feature dependencies
+requests>=2.25.0      # For HTTP requests to LLM API
+python-dotenv>=0.19.0 # For loading .env configuration files
+
+# Optional enhancements (not currently used but could be added)
+# Pillow>=8.0.0        # For advanced graphics preview
+# numpy>=1.20.0        # For array operations in graphics

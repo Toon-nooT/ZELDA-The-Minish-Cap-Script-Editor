@@ -1,0 +1,122 @@
+"CHAPTER";"SUBINDEX";"TEXT_EN"
+"67";"1";""
+"67";"2";""
+"67";"3";"Oh, no... A customer...
+
+Why did I ever start a treasure
+game shop, anyway? All right then...
+Ahem... Welcome to a fascinating 
+world of treasure, blah-blah-blah.
+In this wonderland, you can test your
+luck and win big bucks...maybe.
+I don't really recommend it myself,
+but whatever. It's your wallet."
+"67";"4";"It's 10 Rupees for one try, if you still
+want to throw your money away on such
+a terrible pastime... I would really just
+save it if I were you...
+  [opt:FF]Give it a try [opt:4205]Quit"
+"67";"5";"Oh, good, good! It really is your lucky
+day! You don't have enough Rupees!
+I'm telling you, this gambling nonsense
+is no good. You're better off without!"
+"67";"6";"Right. Right. That's great.
+
+Gambling's no good, kid.
+You made the right choice."
+"67";"7";""
+"67";"8";""
+"67";"9";"Ahh... Well, the prize is now up
+to [var:01] Rupees.
+If you keep playing, your wallet will
+explode! Maybe it's best to stop now.
+After all, you never know when your
+luck will run out and leave you broke.
+But...you probably want to keep
+going, don't you?!
+  [opt:FF]Yes, let's  [opt:FF]No, thanks"
+"67";"10";""
+"67";"11";""
+"67";"12";"Level 1 is more than enough to take 
+your money, but if you're feeling
+particularly self-destructive, we've
+even got level 2 now, rue the day...
+Which level would you like to try?
+  [opt:FF]Level 1: Easy   [opt:FF]Level 2: Hard"
+"67";"13";"I see...
+Well, I guess I can't talk you out of it.
+All right, I'll get it set up.
+Just go in back after I do."
+"67";"14";""
+"67";"15";""
+"67";"16";""
+"67";"17";""
+"67";"18";""
+"67";"19";""
+"67";"20";""
+"67";"21";""
+"67";"22";"Just open whichever chest you like.
+
+If you win, then I'll double the amount
+of your bet."
+"67";"23";"Just open whichever chest you like.
+
+If you win, then I'll triple the amount
+of your bet."
+"67";"24";"You've already paid the man. You might
+as well play his game."
+"67";"25";"Congratulations.
+Your prize is [var:01] Rupees.
+I wouldn't recommend it, but...you can
+wager your winnings and try again.
+Think about it. You already got a prize
+and everything. Don't push your luck.
+  [opt:4219]Let's do it!   [opt:421A]No, thanks"
+"67";"26";"Ah... I see...
+
+Well, when you're ready,
+just open another chest."
+"67";"27";"Right! I'm so glad you've finally come
+back to reality!
+Just go wait in the front room. I'll
+be right out with your prize."
+"67";"28";"Ahh, I just can't take this!
+Please, just stop now while you can!
+Your prize is 999 Rupees.
+Just take it, and never gamble again!"
+"67";"29";"Now, see! See what happens when you
+gamble! Oh, I tried to warn you!
+So... You're really done, right?"
+"67";"30";"Which level would you like to try?
+  [opt:FF]Level 1: Easy   [opt:FF]Level 2: Hard"
+"67";"31";"Now, when you're ready,
+just choose a chest."
+"67";"32";"Congratulations.
+Here's your prize of [var:01] Rupees.
+But I just want to warn you, the wheel
+of fortune is ever turning.
+You may think you've found easy money,
+but life's not always like that.
+What I'm saying here is...stay away,
+kid. Gambling's no good."
+"67";"33";"Sorry, no prize this time.
+
+That's right. Gambling's not what you
+thought it was, is it?
+And don't think ""Maybe I'll win next
+time,"" either. 
+Wake up, man! Get out of here before
+you lose the shirt off your back!"
+"67";"34";"Ahh... He's finally opened up!
+I can't wait to get crackin'!"
+"67";"35";"How's it goin'?
+You winnin' much, pal?"
+"67";"36";"Don't get hooked on gambling.
+You always lose in the end...
+But people keep playing!"
+"67";"37";"I guess this is no time for games,
+really, is it?"
+"67";"38";""
+"67";"39";""
+"67";"40";""
+"67";"41";""

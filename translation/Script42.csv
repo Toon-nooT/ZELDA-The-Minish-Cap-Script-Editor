@@ -1,0 +1,51 @@
+"CHAPTER";"SUBINDEX";"TEXT_EN"
+"42";"1";""
+"42";"2";"So, what do you say, huh?
+  [opt:FF]Sure [opt:2905]No, thanks"
+"42";"3";"Thanks a lot!"
+"42";"4";"You don't have enough [red]Rupees[white]"
+"42";"5";"You can't hold no more stuff.
+Come back later."
+"42";"6";"Pfeh!
+Then get lost!"
+"42";"7";""
+"42";"8";""
+"42";"9";""
+"42";"10";""
+"42";"11";""
+"42";"12";"OK, ya got me!
+
+I'll make it up to you by selling
+you [red]bombs[white]"
+"42";"13";"OK, ya got me!
+Let me make it up to ya!
+This fabulous [red]Grip Ring [white]"
+"42";"14";"OK, ya got me!
+
+I'll make it up to you by selling you
+a [red]Kinstone piece [white]"
+"42";"15";"OK, ya got me!
+
+I'll make it up to you by selling
+you [red]arrows[white]"
+"42";"16";"I wanna sell you [red]arrows[white]"
+"42";"17";"OK, ya got me!
+Let me make it up to ya!
+You can have this most deluxe of all
+[red]bottles[white]"
+"42";"18";"I ain't got nothin' ta sell!"
+"42";"19";"OK, ya got me!
+
+I'll make it up to you by
+telling you something good!
+[ptr:1329]"
+"42";"20";"A friend of mine in a [green]cave just east of
+here, in Trilby Highlands[white]"
+"42";"21";"OK, ya got me!
+
+I'll make it up to you by fusing
+Kinstones with you for [var:01] Rupees!
+[ptr:1529]"
+"42";"22";"You wanna?
+  [opt:2902]Yes [opt:2905]No"
+"42";"23";"You don't wanna?"

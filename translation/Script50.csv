@@ -1,0 +1,96 @@
+"CHAPTER";"SUBINDEX";"TEXT_EN"
+"50";"1";""
+"50";"2";"What? What do you want? Why are
+you bothering me, kid?
+Huh? Oh, my name's Gorman. I'm trying
+my hand at real estate.
+Turns out, it's a total pain. Like right
+now, I'm looking for a tenant, you see?
+But the thing is, I can only rent to a
+woman, single occupancy.
+Too many tenants would make the
+place dirty. And they'd be loud.
+I like things nice and quiet, see?
+And this is all just too much hassle.
+[ptr:0231]"
+"50";"3";"If you find anyone who can rent this
+place, would you let me know?"
+"50";"4";"Oh! You have a house to show me?
+[opt:FF]Yes [opt:3109]No"
+"50";"5";"Oh! You've found me a house to rent?
+[opt:FF]Yes [opt:310A]No"
+"50";"6";"Oh! You're showing me an empty house?
+[opt:FF]Yes [opt:310B]No"
+"50";"7";"Really? Thanks!
+I want to go see it right away!"
+"50";"8";"Thanks!
+I can't wait to check it out!"
+"50";"9";"Thanks!
+I'll get right on it!"
+"50";"10";"Oh... Well, let me know if
+you hear anything."
+"50";"11";"Oh, come on!! Well, you HAVE to tell
+me if you hear about anything good!"
+"50";"12";"Hey, why not?! Well, let me know
+if something comes up!"
+"50";"13";"I'll build here, I think..."
+"50";"14";"Nice house, huh, kid?
+It's brand-spankin' new, I tell ya!
+But I just need another tenant,
+a single woman, like before.
+[ptr:0E31]"
+"50";"15";"Well, if you know any nice young
+ladies needing a home, let me know!"
+"50";"16";"Oh! You have a house to show me?
+[opt:FF]Yes [opt:3109]No"
+"50";"17";"Oh! You've found me a house?
+[opt:FF]Yes [opt:310A]No"
+"50";"18";"Oh! You're showing me an empty house?
+[opt:FF]Yes [opt:310B]No"
+"50";"19";"Really?
+Oh, and it's so nice and new!"
+"50";"20";"Oh, fabulous!
+And it's so clean and new!"
+"50";"21";"Whoa! Thanks! And it's a new
+house and everything!"
+"50";"22";"I've lined up a sizable pile of cash
+from my rental properties...
+Maybe I should start breeding pets
+next. Moohahaha!"
+"50";"23";"Oh, hello, [var:00]"
+"50";"24";"If you ever need a [red]charm[white]"
+"50";"25";"Want a [red]charm [white]"
+"50";"26";"All right! There you go!
+Come back anytime!"
+"50";"27";"OK... But feel free to ask anytime!"
+"50";"28";"Oh, you don't have an empty bottle.
+Well, come back when you have one."
+"50";"29";"Welcome, [var:00]"
+"50";"30";"If you ever need a [red]charm[white]"
+"50";"31";"Want a [red]charm [white]"
+"50";"32";"All right! There it is!
+Come back anytime!"
+"50";"33";"OK... But feel free to ask anytime!"
+"50";"34";"Oh, you don't have an empty bottle.
+Well, come back when you have one."
+"50";"35";"Oh, [var:00]"
+"50";"36";"If you ever need a [red]charm[white]"
+"50";"37";"Want a [red]charm [white]"
+"50";"38";"All right! There it is!
+Come back anytime!"
+"50";"39";"OK... But feel free to ask anytime!"
+"50";"40";"Oh, you don't have an [blue]empty bottle[white]"
+"50";"41";"If you have an empty bottle, I can put
+one of my homemade [red]charms [white]"
+"50";"42";"If you have an empty bottle, I can put
+one of my homemade [red]charms [white]"
+"50";"43";"If you have an empty bottle, I can put
+one of my homemade [red]charms [white]"
+"50";"44";""
+"50";"45";""
+"50";"46";""
+"50";"47";""
+"50";"48";""
+"50";"49";""
+"50";"50";""
+"50";"51";""
